@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1001,
+    "enName": "ecdict-basic3000",
+    "name": "ECDICT 高频 3000",
+    "description": "ECDICT 1.0.28 提取；按当代词频排序，含中文释义及源数据音标。",
+    "url": "ecdict-basic3000.json",
+    "length": 3000,
+    "language": "en",
+    "translateLanguage": "zh-CN",
+    "version": 1,
+    "type": "word",
+    "custom": false,
+    "hidden": false,
+    "category": "高频词",
+    "tags": [
+      "入门词库"
+    ],
+    "cover": "/imgs/dictionaries/ecdict-basic3000.svg",
+    "source": "ECDICT 1.0.28",
+    "license": "MIT"
+  },
+  {
+    "id": 1010,
+    "enName": "ecdict-zk",
+    "name": "ECDICT 中考",
+    "description": "ECDICT 1.0.28 提取；按当代词频排序，含中文释义及源数据音标。",
+    "url": "ecdict-zk.json",
+    "length": 1600,
+    "language": "en",
+    "translateLanguage": "zh-CN",
+    "version": 1,
+    "type": "word",
+    "custom": false,
+    "hidden": false,
+    "category": "考试词库",
+    "tags": [
+      "中考"
+    ],
+    "cover": "/imgs/dictionaries/ecdict-zk.svg",
+    "source": "ECDICT 1.0.28",
+    "license": "MIT"
+  },
+  {
+    "id": 1011,
+    "enName": "ecdict-gk",
+    "name": "ECDICT 高考",
+    "description": "ECDICT 1.0.28 提取；按当代词频排序，含中文释义及源数据音标。",
+    "url": "ecdict-gk.json",
+    "length": 3674,
+    "language": "en",
+    "translateLanguage": "zh-CN",
+    "version": 1,
+    "type": "word",
+    "custom": false,
+    "hidden": false,
+    "category": "考试词库",
+    "tags": [
+      "高考"
+    ],
+    "cover": "/imgs/dictionaries/ecdict-gk.svg",
+    "source": "ECDICT 1.0.28",
+    "license": "MIT"
+  },
+  {
+    "id": 1012,
+    "enName": "ecdict-cet4",
+    "name": "ECDICT 四级",
+    "description": "ECDICT 1.0.28 提取；按当代词频排序，含中文释义及源数据音标。",
+    "url": "ecdict-cet4.json",
+    "length": 3846,
+    "language": "en",
+    "translateLanguage": "zh-CN",
+    "version": 1,
+    "type": "word",
+    "custom": false,
+    "hidden": false,
+    "category": "考试词库",
+    "tags": [
+      "四级"
+    ],
+    "cover": "/imgs/dictionaries/ecdict-cet4.svg",
+    "source": "ECDICT 1.0.28",
+    "license": "MIT"
+  },
+  {
+    "id": 1013,
+    "enName": "ecdict-cet6",
+    "name": "ECDICT 六级",
+    "description": "ECDICT 1.0.28 提取；按当代词频排序，含中文释义及源数据音标。",
+    "url": "ecdict-cet6.json",
+    "length": 5406,
+    "language": "en",
+    "translateLanguage": "zh-CN",
+    "version": 1,
+    "type": "word",
+    "custom": false,
+    "hidden": false,
+    "category": "考试词库",
+    "tags": [
+      "六级"
+    ],
+    "cover": "/imgs/dictionaries/ecdict-cet6.svg",
+    "source": "ECDICT 1.0.28",
+    "license": "MIT"
+  },
+  {
+    "id": 1016,
+    "enName": "ecdict-ielts",
+    "name": "ECDICT 雅思",
+    "description": "ECDICT 1.0.28 提取；按当代词频排序，含中文释义及源数据音标。",
+    "url": "ecdict-ielts.json",
+    "length": 5038,
+    "language": "en",
+    "translateLanguage": "zh-CN",
+    "version": 1,
+    "type": "word",
+    "custom": false,
+    "hidden": false,
+    "category": "考试词库",
+    "tags": [
+      "雅思"
+    ],
+    "cover": "/imgs/dictionaries/ecdict-ielts.svg",
+    "source": "ECDICT 1.0.28",
+    "license": "MIT"
+  }
+]

@@ -1,0 +1,251 @@
+{
+  "release": "1.0.28",
+  "database_entries": 3402564,
+  "learning_candidates": 26290,
+  "tag_counts": {
+    "gk": 3674,
+    "zk": 1600,
+    "toefl": 6970,
+    "gre": 7504,
+    "cet6": 5406,
+    "cet4": 3846,
+    "ky": 4801,
+    "ielts": 5038
+  },
+  "dictionaries": [
+    {
+      "id": 1001,
+      "enName": "ecdict-basic3000",
+      "name": "ECDICT 高频 3000",
+      "description": "ECDICT 1.0.28 提取；按当代词频排序，含中文释义及源数据音标。",
+      "url": "ecdict-basic3000.json",
+      "length": 3000,
+      "language": "en",
+      "translateLanguage": "zh-CN",
+      "version": 1,
+      "type": "word",
+      "custom": false,
+      "hidden": false,
+      "category": "高频词",
+      "tags": [
+        "入门词库"
+      ],
+      "cover": "/imgs/dictionaries/ecdict-basic3000.svg",
+      "source": "ECDICT 1.0.28",
+      "license": "MIT"
+    },
+    {
+      "id": 1002,
+      "enName": "ecdict-basic10000",
+      "name": "ECDICT 高频 10000",
+      "description": "ECDICT 1.0.28 提取；按当代词频排序，含中文释义及源数据音标。",
+      "url": "ecdict-basic10000.json",
+      "length": 10000,
+      "language": "en",
+      "translateLanguage": "zh-CN",
+      "version": 1,
+      "type": "word",
+      "custom": false,
+      "hidden": false,
+      "category": "高频词",
+      "tags": [
+        "进阶词库"
+      ],
+      "cover": "/imgs/dictionaries/ecdict-basic10000.svg",
+      "source": "ECDICT 1.0.28",
+      "license": "MIT"
+    },
+    {
+      "id": 1010,
+      "enName": "ecdict-zk",
+      "name": "ECDICT 中考",
+      "description": "ECDICT 1.0.28 提取；按当代词频排序，含中文释义及源数据音标。",
+      "url": "ecdict-zk.json",
+      "length": 1600,
+      "language": "en",
+      "translateLanguage": "zh-CN",
+      "version": 1,
+      "type": "word",
+      "custom": false,
+      "hidden": false,
+      "category": "考试词库",
+      "tags": [
+        "中考"
+      ],
+      "cover": "/imgs/dictionaries/ecdict-zk.svg",
+      "source": "ECDICT 1.0.28",
+      "license": "MIT"
+    },
+    {
+      "id": 1011,
+      "enName": "ecdict-gk",
+      "name": "ECDICT 高考",
+      "description": "ECDICT 1.0.28 提取；按当代词频排序，含中文释义及源数据音标。",
+      "url": "ecdict-gk.json",
+      "length": 3674,
+      "language": "en",
+      "translateLanguage": "zh-CN",
+      "version": 1,
+      "type": "word",
+      "custom": false,
+      "hidden": false,
+      "category": "考试词库",
+      "tags": [
+        "高考"
+      ],
+      "cover": "/imgs/dictionaries/ecdict-gk.svg",
+      "source": "ECDICT 1.0.28",
+      "license": "MIT"
+    },
+    {
+      "id": 1012,
+      "enName": "ecdict-cet4",
+      "name": "ECDICT 四级",
+      "description": "ECDICT 1.0.28 提取；按当代词频排序，含中文释义及源数据音标。",
+      "url": "ecdict-cet4.json",
+      "length": 3846,
+      "language": "en",
+      "translateLanguage": "zh-CN",
+      "version": 1,
+      "type": "word",
+      "custom": false,
+      "hidden": false,
+      "category": "考试词库",
+      "tags": [
+        "四级"
+      ],
+      "cover": "/imgs/dictionaries/ecdict-cet4.svg",
+      "source": "ECDICT 1.0.28",
+      "license": "MIT"
+    },
+    {
+      "id": 1013,
+      "enName": "ecdict-cet6",
+      "name": "ECDICT 六级",
+      "description": "ECDICT 1.0.28 提取；按当代词频排序，含中文释义及源数据音标。",
+      "url": "ecdict-cet6.json",
+      "length": 5406,
+      "language": "en",
+      "translateLanguage": "zh-CN",
+      "version": 1,
+      "type": "word",
+      "custom": false,
+      "hidden": false,
+      "category": "考试词库",
+      "tags": [
+        "六级"
+      ],
+      "cover": "/imgs/dictionaries/ecdict-cet6.svg",
+      "source": "ECDICT 1.0.28",
+      "license": "MIT"
+    },
+    {
+      "id": 1014,
+      "enName": "ecdict-ky",
+      "name": "ECDICT 考研",
+      "description": "ECDICT 1.0.28 提取；按当代词频排序，含中文释义及源数据音标。",
+      "url": "ecdict-ky.json",
+      "length": 4801,
+      "language": "en",
+      "translateLanguage": "zh-CN",
+      "version": 1,
+      "type": "word",
+      "custom": false,
+      "hidden": false,
+      "category": "考试词库",
+      "tags": [
+        "考研"
+      ],
+      "cover": "/imgs/dictionaries/ecdict-ky.svg",
+      "source": "ECDICT 1.0.28",
+      "license": "MIT"
+    },
+    {
+      "id": 1015,
+      "enName": "ecdict-toefl",
+      "name": "ECDICT 托福",
+      "description": "ECDICT 1.0.28 提取；按当代词频排序，含中文释义及源数据音标。",
+      "url": "ecdict-toefl.json",
+      "length": 6970,
+      "language": "en",
+      "translateLanguage": "zh-CN",
+      "version": 1,
+      "type": "word",
+      "custom": false,
+      "hidden": false,
+      "category": "考试词库",
+      "tags": [
+        "托福"
+      ],
+      "cover": "/imgs/dictionaries/ecdict-toefl.svg",
+      "source": "ECDICT 1.0.28",
+      "license": "MIT"
+    },
+    {
+      "id": 1016,
+      "enName": "ecdict-ielts",
+      "name": "ECDICT 雅思",
+      "description": "ECDICT 1.0.28 提取；按当代词频排序，含中文释义及源数据音标。",
+      "url": "ecdict-ielts.json",
+      "length": 5038,
+      "language": "en",
+      "translateLanguage": "zh-CN",
+      "version": 1,
+      "type": "word",
+      "custom": false,
+      "hidden": false,
+      "category": "考试词库",
+      "tags": [
+        "雅思"
+      ],
+      "cover": "/imgs/dictionaries/ecdict-ielts.svg",
+      "source": "ECDICT 1.0.28",
+      "license": "MIT"
+    },
+    {
+      "id": 1017,
+      "enName": "ecdict-gre",
+      "name": "ECDICT GRE",
+      "description": "ECDICT 1.0.28 提取；按当代词频排序，含中文释义及源数据音标。",
+      "url": "ecdict-gre.json",
+      "length": 7504,
+      "language": "en",
+      "translateLanguage": "zh-CN",
+      "version": 1,
+      "type": "word",
+      "custom": false,
+      "hidden": false,
+      "category": "考试词库",
+      "tags": [
+        "GRE"
+      ],
+      "cover": "/imgs/dictionaries/ecdict-gre.svg",
+      "source": "ECDICT 1.0.28",
+      "license": "MIT"
+    },
+    {
+      "id": 1018,
+      "enName": "ecdict-oxford",
+      "name": "ECDICT 牛津核心词",
+      "description": "ECDICT 1.0.28 提取；按当代词频排序，含中文释义及源数据音标。",
+      "url": "ecdict-oxford.json",
+      "length": 3344,
+      "language": "en",
+      "translateLanguage": "zh-CN",
+      "version": 1,
+      "type": "word",
+      "custom": false,
+      "hidden": false,
+      "category": "核心词",
+      "tags": [
+        "牛津核心"
+      ],
+      "cover": "/imgs/dictionaries/ecdict-oxford.svg",
+      "source": "ECDICT 1.0.28",
+      "license": "MIT"
+    }
+  ],
+  "source": "https://github.com/skywind3000/ECDICT/releases/tag/1.0.28",
+  "license": "MIT",
+  "notes": "学习列表去重并排除短语、非英文拼写及没有中文释义的词条；词频与考试标签来自 ECDICT，不代表当前考试官方大纲。单套源音标兼容显示，未补造例句。"
+}

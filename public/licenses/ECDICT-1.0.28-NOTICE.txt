@@ -1,0 +1,5 @@
+ECDICT 1.0.28 — Copyright (c) 2017 Linwei
+Source: https://github.com/skywind3000/ECDICT/releases/tag/1.0.28
+License: MIT (see ECDICT-1.0.28-LICENSE.txt).
+Learning lists are derived from original exam tags and frequency ranks. They are not current official exam syllabi.
+The source provides one phonetic field, displayed compatibly in the app. No examples or audio recordings were fabricated.

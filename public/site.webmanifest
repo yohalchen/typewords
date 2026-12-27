@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "TypeWords",
+  "short_name": "TypeWords",
+  "description": "阅读英文文章，积累单词，听读与复习。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F7F8",
+  "theme_color": "#164C46",
+  "icons": [
+    {
+      "src": "icons/typewords-192-v1.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/typewords-512-v1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

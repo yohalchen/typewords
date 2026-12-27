@@ -1,0 +1,30 @@
+[Unit]
+Description=TypeWords accounts and personal book backups
+After=network.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+StateDirectory=typewords
+StateDirectoryMode=0700
+WorkingDirectory=/opt/typewords-account
+ExecStart=/usr/bin/python3 /opt/typewords-account/account_server.py
+Environment=TYPEWORDS_DB=/var/lib/typewords/accounts.sqlite3
+Environment=TYPEWORDS_ORIGIN=https://type.liqiba.com
+Environment=PORT=8787
+EnvironmentFile=/etc/typewords-account.env
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/typewords
+RestrictAddressFamilies=AF_INET AF_UNIX
+UMask=0077
+MemoryMax=256M
+TasksMax=64
+LimitNOFILE=512
+
+[Install]
+WantedBy=multi-user.target

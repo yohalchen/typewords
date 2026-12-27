@@ -1,0 +1,10 @@
+Supplemental English dictionary data
+
+Source: Wiktionary contributors, via Kaikki.org / Wiktextract.
+https://en.wiktionary.org/  https://kaikki.org/
+Data license: Creative Commons Attribution-ShareAlike 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The application fetches public, word-specific English entries on demand through its server and caches selected pronunciations, usage examples and etymology text. Each enriched word displays an attribution link to its English Wiktionary entry and this license. The original contributors and revision history are available through those source pages.
+
+Adaptations: a subset is selected and reformatted; short usage examples are preferred; attested affix components are displayed as a learning aid; optional Chinese text is machine translated and labeled in the interface. Supplemental data and adaptations remain under CC BY-SA 4.0. No endorsement by Wiktionary or Kaikki is implied. Bundled original learning lists retain their existing notices and project license.

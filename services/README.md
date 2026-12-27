@@ -1,0 +1,5 @@
+# Optional account and dictionary backend
+
+Python 3; run `python3 account_server.py` from this directory. Configure `TYPEWORDS_DB` to a writable private SQLite path, `TYPEWORDS_ORIGIN` to your own HTTPS origin, `TYPEWORDS_EXTRA_ORIGINS` if needed, `PORT` (defaults to 8787), `TYPEWORDS_OTP_SECRET`, and SMTP variables (`SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `SMTP_FROM`) for email verification. Keep all credentials in environment variables, never in Git. Serve `/api/` through your own HTTPS reverse proxy to loopback. `ecdict_data.py`/`build_ecdict.py`/`build_chinese_index.py` provide dictionary installation and indexing; `speech_service.py` reads optional Azure Speech settings from environment variables. Configure optional translation providers separately.
+
+Source and tests are provided; production account databases, credentials, deployment-only operations and unlicensed course texts are intentionally excluded. Review and test your own installation before making it public.

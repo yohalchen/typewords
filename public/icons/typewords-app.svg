@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#287C70"/>
+      <stop offset="1" stop-color="#123F3B"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFFDF2"/>
+      <stop offset="1" stop-color="#EAEFE0"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1024v1024H0z"/>
+  <!-- Original TypeWords mark: open pages and a warm bookmark. -->
+  <path fill="#0A302D" opacity=".3" d="M216 342q154-49 296 40 142-89 296-40v384q-160-42-296 35-136-77-296-35z"/>
+  <path fill="url(#paper)" d="M220 303q148-45 292 49 144-94 292-49v381q-148-40-292 52-144-92-292-52z"/>
+  <path fill="#D5E5D6" d="M500 346q6 3 12 6 6-3 12-6v383l-12 7-12-7z"/>
+  <path fill="#F2AF65" d="M669 291q32-6 65-4v161l-32-24-33 23z"/>
+  <g fill="none" stroke="#559487" stroke-width="23" stroke-linecap="round">
+    <path d="M292 414q64-4 133 30"/>
+    <path d="M292 494q64-4 133 30"/>
+    <path d="M292 574q47-3 94 15"/>
+    <path d="M599 526q64-32 133-30"/>
+    <path d="M599 606q64-32 133-30"/>
+  </g>
+</svg>
