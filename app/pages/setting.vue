@@ -52,9 +52,9 @@ type HistoryBackupMeta = HistoryBackupIndexItem & {
 
 let route = useRoute()
 const { t } = useI18n()
-let title = APP_NAME + t('setting_page_title_suffix')
+const title = computed(() => APP_NAME + t('setting_page_title_suffix'))
 useSeoMeta({
-  title: title,
+  title: () => title.value,
   description: title,
   ogTitle: title,
   ogDescription: title,

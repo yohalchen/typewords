@@ -9,8 +9,9 @@ import { APP_NAME, GITHUB } from '@/core/config/env.ts'
       {{ $t('about_thanks') }}
     </p>
     <p>
-      {{ $t('github_address') }}<a :href="GITHUB" target="_blank">{{ GITHUB }}</a>
+      {{ $t('github_address') }}<a :href="GITHUB" target="_blank" rel="noopener noreferrer">{{ GITHUB }}</a>
     </p>
+    <p class="text-sm">Yohal 定制版 · 基于 zyronon/TypeWords，采用 GPL-3.0 开源协议。</p>
     <div class="flex flex-col gap-2 mt-20 feedback-links">
       <div class="">常见问题： <RouterLink to="/help">常见问题解答</RouterLink></div>
       <div>反馈：<a :href="GITHUB + '/issues'" target="_blank" rel="noopener">GitHub Issues</a></div>

@@ -10,8 +10,8 @@ import { defineNuxtConfig } from 'nuxt/config'
 let latestCommitHash = ''
 let latestCommitTime = ''
 try {
-  latestCommitHash = execSync('git rev-parse --short HEAD').toString().trim()
-  latestCommitTime = execSync('git log -1 --format=%ci').toString().trim()
+  latestCommitHash = process.env.TYPEWORDS_BUILD_ID || execSync('git rev-parse --short HEAD').toString().trim()
+  latestCommitTime = process.env.TYPEWORDS_BUILD_TIME || execSync('git log -1 --format=%ci').toString().trim()
 } catch (e) {
   latestCommitHash = 'unknown'
   latestCommitTime = 'unknown'
@@ -54,7 +54,7 @@ export default defineNuxtConfig({
     baseURL: appBaseURL,
     // keepalive: true,
     head: {
-      title: 'Type Words — 免费英语单词练习 | Free English Typing Practice', // default fallback title
+      title: 'Type Words · 英语学习与背单词', // default fallback title
       htmlAttrs: {
         lang: 'zh-CN',
       },
@@ -117,6 +117,8 @@ export default defineNuxtConfig({
       { code: 'tw', language: 'zh-TW', file: 'tw.json', name: '繁體中文' },
     ],
     defaultLocale: 'zh',
+    // Use Chinese on first load, including browsers with an English language preference.
+    detectBrowserLanguage: false,
     // langDir:'app/i18n/',
     strategy: 'no_prefix',
   },
